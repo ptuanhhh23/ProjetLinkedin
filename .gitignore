@@ -1,0 +1,16 @@
+# Données brutes et données préparées
+data/
+*.csv
+*.zip
+
+# Fichiers temporaires Jupyter
+.ipynb_checkpoints/
+
+# Environnement Python
+__pycache__/
+.venv/
+venv/
+
+# Configuration locale
+.vscode/
+.env
