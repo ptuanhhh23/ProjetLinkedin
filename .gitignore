@@ -14,3 +14,10 @@ venv/
 # Configuration locale
 .vscode/
 .env
+
+# Modèles entraînés
+models/
+*.joblib
+
+#Notebook de travail local
+notebooks/02_nettoyage.ipynb
