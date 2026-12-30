@@ -63,6 +63,23 @@ On privilégie le rappel de la classe des débutants afin de limiter
 le nombre d'offres pertinentes qui ne seraient pas détectées.
 ## 4. Résultats principaux
 
+On obtient les résultats suivants sur les 16 923 offres de l'ensemble de test.
+
+| Modèle | Accuracy | Précision | Rappel | F1-score |
+|---|---:|---:|---:|---:|
+| Baseline | 54,91 % | 0 % | 0 % | 0 % |
+| Régression logistique | 67,79 % | 63,77 % | 66,16 % | 64,94 % |
+| KNN | 69,61 % | 65,55 % | 68,72 % | 67,10 % |
+
+La précision, le rappel et le F1-score sont calculés pour la classe
+des débutants.
+
+Le KNN obtient les meilleurs résultats parmi les modèles étudiés.
+Il permet d'identifier 68,72 % des offres destinées aux débutants,
+contre 66,16 % pour la régression logistique.
+
+Toutefois, près d'une offre sur trois destinée aux débutants
+reste mal classée.
 ## 5. Organisation du dépôt
 
 Le projet est organisé en quatre notebooks, à exécuter dans l'ordre suivant.
