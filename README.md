@@ -23,8 +23,7 @@ classification binaire.
 
 ## 2. Données
 
-On utilise le jeu de données *LinkedIn Job Postings (2023-2024)*, https://www.kaggle.com/datasets/arshkon/linkedin-job-postings
-disponible sur Kaggle.
+On utilise le jeu de données [LinkedIn Job Postings (2023-2024)](https://www.kaggle.com/datasets/arshkon/linkedin-job-postings), disponible sur Kaggle.
 
 Le fichier `postings.csv` contient initialement 123 849 offres d'emploi.
 
@@ -61,6 +60,7 @@ On compare trois approches :
 
 On privilégie le rappel de la classe des débutants afin de limiter
 le nombre d'offres pertinentes qui ne seraient pas détectées.
+
 ## 4. Résultats principaux
 
 On obtient les résultats suivants sur les 16 923 offres de l'ensemble de test.
